@@ -1,0 +1,104 @@
+Array
+(
+    [0] => Array
+        (
+            [id] => 2
+            [nomor] => Angkot 01
+            [jurusan] => Tj.Priok - Plumpang
+            [harga] => 6000.00
+            [status] => aktif
+            [kondisi] => Mogok
+        )
+
+    [1] => Array
+        (
+            [id] => 6
+            [nomor] => Angkot 02
+            [jurusan] => Kampung Melayu - Duren Sawit
+            [harga] => 5000.00
+            [status] => tidak aktif
+            [kondisi] => Tidak Aktif
+        )
+
+    [2] => Array
+        (
+            [id] => 7
+            [nomor] => Angkot 10
+            [jurusan] => Tanah Abang - Kota
+            [harga] => 6000.00
+            [status] => aktif
+            [kondisi] => Lancar
+        )
+
+    [3] => Array
+        (
+            [id] => 9
+            [nomor] => Angkot 11
+            [jurusan] => Tanah Abang - Kebayoran lama
+            [harga] => 7000.00
+            [status] => aktif
+            [kondisi] => Lancar
+        )
+
+    [4] => Array
+        (
+            [id] => 8
+            [nomor] => Angkot 12
+            [jurusan] => Tanah Abang - Kemayoran
+            [harga] => 8000.00
+            [status] => tidak aktif
+            [kondisi] => Tidak Aktif
+        )
+
+    [5] => Array
+        (
+            [id] => 3
+            [nomor] => Angkot 22
+            [jurusan] => Dwikora - Halim
+            [harga] => 8000.00
+            [status] => aktif
+            [kondisi] => Lancar
+        )
+
+    [6] => Array
+        (
+            [id] => 5
+            [nomor] => Angkot 51
+            [jurusan] => Taman Kota - Budi Luhur
+            [harga] => 5000.00
+            [status] => tidak aktif
+            [kondisi] => Tidak Aktif
+        )
+
+    [7] => Array
+        (
+            [id] => 4
+            [nomor] => Angkot 61
+            [jurusan] => Pulo Gadung - Cempaka Putih
+            [harga] => 7000.00
+            [status] => tidak aktif
+            [kondisi] => Tidak Aktif
+        )
+
+    [8] => Array
+        (
+            [id] => 1
+            [nomor] => Angkot 77
+            [jurusan] => Tj.Priok - Jembatan Item
+            [harga] => 7000.00
+            [status] => aktif
+            [kondisi] => Macet
+        )
+
+    [9] => Array
+        (
+            [id] => 10
+            [nomor] => Angkot 79
+            [jurusan] => Rawa Buntu - Kampus Viktor
+            [harga] => 6000.00
+            [status] => aktif
+            [kondisi] => Lancar
+        )
+
+)
+
